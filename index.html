@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SlotFinder - AI Scheduling Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📅 SlotFinder</h1>
+      <p>Smart AI Scheduling Assistant — Type naturally to find & book free slots!</p>
+    </header>
+
+    <!-- Smart AI Input Box -->
+    <section class="card ai-box">
+      <h2>✨ Quick Book with AI</h2>
+      <p class="hint">Try: <i>"Study tomorrow 4 pm"</i> or <i>"Team meeting today 11 am"</i></p>
+      <div class="input-row">
+        <input type="text" id="aiInput" placeholder="Type your request here..." />
+        <button id="aiBtn">Find & Book</button>
+      </div>
+      <div id="aiMessage" class="message"></div>
+    </section>
+
+    <!-- Manual Booking -->
+    <section class="card">
+      <h2>➕ Add Slot Manually</h2>
+      <div class="form-grid">
+        <input type="text" id="eventTitle" placeholder="Event name (e.g., Maths Revision)" />
+        <input type="date" id="eventDate" />
+        <select id="eventTime">
+          <option value="09:00 AM">09:00 AM</option>
+          <option value="10:00 AM">10:00 AM</option>
+          <option value="11:00 AM">11:00 AM</option>
+          <option value="12:00 PM">12:00 PM</option>
+          <option value="02:00 PM">02:00 PM</option>
+          <option value="03:00 PM">03:00 PM</option>
+          <option value="04:00 PM">04:00 PM</option>
+          <option value="05:00 PM">05:00 PM</option>
+          <option value="06:00 PM">06:00 PM</option>
+        </select>
+        <button id="addBtn">Book Slot</button>
+      </div>
+    </section>
+
+    <!-- AI Suggested Free Slots -->
+    <section class="card">
+      <h2>💡 AI Suggested Free Slots (Today)</h2>
+      <div id="suggestedSlots" class="chips"></div>
+    </section>
+
+    <!-- Booked Slots List -->
+    <section class="card">
+      <h2>📋 Your Booked Slots</h2>
+      <div id="slotsList"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
